@@ -1,0 +1,13 @@
+management:
+    endpoint:
+        health:
+            show-details: always
+    endpoints:
+        web:
+            exposure:
+                include: refresh,health,info
+spring:
+    application:
+        name: pharmacy-service
+    config:
+        import: optional:configserver:http://localhost:8888
